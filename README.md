@@ -8,7 +8,9 @@ Finding paths through the jungle of code.
 
 - 🎓 Computer Engineering student at the [Enzo Ferrari Department of Engineering](https://www.dief.unimore.it/) (DIEF), University of Modena and Reggio Emilia (UNIMORE)
 
-## Tools
+## Tech Stack
+
+### Environment
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
