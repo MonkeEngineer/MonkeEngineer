@@ -4,6 +4,10 @@
 
 Finding paths through the jungle of code.
 
+## About Me
+
+- 🎓 Computer Engineering student at the [Enzo Ferrari Department of Engineering](https://www.dief.unimore.it/) (DIEF), University of Modena and Reggio Emilia (UNIMORE)
+
 ## Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
