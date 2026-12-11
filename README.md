@@ -7,6 +7,7 @@ Finding paths through the jungle of code.
 ## About Me
 
 - 🎓 Computer Engineering student at the [Enzo Ferrari Department of Engineering](https://www.dief.unimore.it/) (DIEF), University of Modena and Reggio Emilia (UNIMORE)
+- 🌱 Currently learning: Industry 4.0 (IoT, image processing, cybersecurity)
 
 ## Tech Stack
 
