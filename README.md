@@ -18,3 +18,7 @@ Finding paths through the jungle of code.
 ## Social Links
 
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/MonkeEngineer)
+
+---
+
+<sub>Banner photo by [Walter Martin](https://unsplash.com/@rise13law) on [Unsplash](https://unsplash.com)</sub>
