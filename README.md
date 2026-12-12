@@ -9,12 +9,22 @@ Finding paths through the jungle of code.
 - 🎓 Computer Engineering student at the [Enzo Ferrari Department of Engineering](https://www.dief.unimore.it/) (DIEF), University of Modena and Reggio Emilia (UNIMORE)
 - 🌱 Currently learning: Industry 4.0 (IoT, image processing, cybersecurity)
 
+## Projects
+
+Currently I'm working on these projects, learning something new along the way:
+
+- [**Knot Calendar**](https://github.com/MonkeEngineer/knot-calendar): a self-hosted calendar engine with a REST API for events, recurrences, reminders and attachments. *Knot forget.* (early stage)
+
 ## Tech Stack
 
 ### Environment
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+### Languages
+
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 
 ## Social Links
 
