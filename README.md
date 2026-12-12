@@ -11,7 +11,7 @@ Finding paths through the jungle of code.
 
 ## Projects
 
-Currently I'm working on these projects, learning something new along the way:
+Currently I'm working on these projects:
 
 - [**Knot Calendar**](https://github.com/MonkeEngineer/knot-calendar): a self-hosted calendar engine with a REST API for events, recurrences, reminders and attachments. *Knot forget.* (early stage)
 
