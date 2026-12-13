@@ -33,6 +33,7 @@ Currently I'm working on these projects:
 ## Social Links
 
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/MonkeEngineer)
+[![DEV](https://img.shields.io/badge/DEV.to-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/monkeengineer)
 
 ---
 
