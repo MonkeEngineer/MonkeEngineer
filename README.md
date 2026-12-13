@@ -23,27 +23,17 @@ Currently I'm working on these projects:
 
 ### Environment
 
-<img height="40" src="https://cdn.simpleicons.org/git" alt="Git">
-<img height="40" src="https://cdn.simpleicons.org/linux" alt="Linux">
+<img height="40" src="https://img.shields.io/badge/-%20-F05032?logo=git&logoColor=white&style=for-the-badge&logoSize=auto" alt="Git">
+<img height="40" src="https://img.shields.io/badge/-%20-FCC624?logo=linux&logoColor=black&style=for-the-badge&logoSize=auto" alt="Linux">
 
 ### Languages
 
-<img height="40" src="https://cdn.simpleicons.org/go" alt="Go">
+<img height="40" src="https://img.shields.io/badge/-%20-00ADD8?logo=go&logoColor=white&style=for-the-badge&logoSize=auto" alt="Go">
 
 ## Social Links
 
-<a href="https://x.com/MonkeEngineer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF">
-    <img height="40" src="https://cdn.simpleicons.org/x/000000" alt="X">
-  </picture>
-</a>
-<a href="https://dev.to/monkeengineer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/devdotto/FFFFFF">
-    <img height="40" src="https://cdn.simpleicons.org/devdotto/0A0A0A" alt="DEV.to">
-  </picture>
-</a>
+<a href="https://x.com/MonkeEngineer"><img height="40" src="https://img.shields.io/badge/-%20-000000?logo=x&logoColor=white&style=for-the-badge&logoSize=auto" alt="X"></a>
+<a href="https://dev.to/monkeengineer"><img height="40" src="https://img.shields.io/badge/-%20-0A0A0A?logo=devdotto&logoColor=white&style=for-the-badge&logoSize=auto" alt="DEV.to"></a>
 
 ---
 
