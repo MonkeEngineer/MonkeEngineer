@@ -2,7 +2,10 @@
 
 # MonkeEngineer
 
-Finding paths through the jungle of code.
+🌿 Finding paths through the jungle of code.
+
+- 🪢 Building [Knot Calendar](https://github.com/MonkeEngineer/knot-calendar) in public
+- 🐛 Posting progress and the bugs I've "eaten"
 
 ## About Me
 
