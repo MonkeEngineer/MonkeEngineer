@@ -23,11 +23,16 @@ Currently I'm working on these projects:
 
 ### Environment
 
-<img height="40" src="https://img.shields.io/badge/-%20-F05032?logo=git&logoColor=white&style=for-the-badge&logoSize=auto" alt="Git"> <img height="40" src="https://img.shields.io/badge/-%20-FCC624?logo=linux&logoColor=black&style=for-the-badge&logoSize=auto" alt="Linux">
+<table><tr>
+<td><a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a></td>
+<td><a href="https://www.linux.org/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a></td>
+</tr></table>
 
 ### Languages
 
-<img height="40" src="https://img.shields.io/badge/-%20-00ADD8?logo=go&logoColor=white&style=for-the-badge&logoSize=auto" alt="Go">
+<table><tr>
+<td><a href="https://go.dev/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/></a></td>
+</tr></table>
 
 ## Social Links
 
