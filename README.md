@@ -23,17 +23,21 @@ Currently I'm working on these projects:
 
 ### Environment
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+<table><tr>
+<td><a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a></td>
+<td><a href="https://www.linux.org/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a></td>
+</tr></table>
 
 ### Languages
 
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+<table><tr>
+<td><a href="https://go.dev/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/></a></td>
+</tr></table>
 
 ## Social Links
 
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/MonkeEngineer)
-[![DEV](https://img.shields.io/badge/DEV.to-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/monkeengineer)
+<a href="https://x.com/MonkeEngineer"><img height="40" src="https://img.shields.io/badge/-%20-000000?logo=x&logoColor=white&style=for-the-badge&logoSize=auto" alt="X"></a>
+<a href="https://dev.to/monkeengineer"><img height="40" src="https://img.shields.io/badge/-%20-0A0A0A?logo=devdotto&logoColor=white&style=for-the-badge&logoSize=auto" alt="DEV.to"></a>
 
 ---
 
