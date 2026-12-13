@@ -23,8 +23,7 @@ Currently I'm working on these projects:
 
 ### Environment
 
-<img height="40" src="https://img.shields.io/badge/-%20-F05032?logo=git&logoColor=white&style=for-the-badge&logoSize=auto" alt="Git">
-<img height="40" src="https://img.shields.io/badge/-%20-FCC624?logo=linux&logoColor=black&style=for-the-badge&logoSize=auto" alt="Linux">
+<img height="40" src="https://img.shields.io/badge/-%20-F05032?logo=git&logoColor=white&style=for-the-badge&logoSize=auto" alt="Git"> <img height="40" src="https://img.shields.io/badge/-%20-FCC624?logo=linux&logoColor=black&style=for-the-badge&logoSize=auto" alt="Linux">
 
 ### Languages
 
